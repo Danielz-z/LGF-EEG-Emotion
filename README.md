@@ -27,8 +27,9 @@ and improve subject-independent generalization.
 
 ### Awards & Recognition
 
-- 📄 **Paper accepted as an Oral Presentation** at the **IEEE Engineering in Medicine and Biology Conference (EMBC)**.
-- **Local–Global Feature Fusion for Subject-Independent EEG Emotion Recognition**  
+- 📄 **Paper published in the Proceedings of the IEEE Engineering in Medicine and Biology Conference (EMBC 2026)** (oral presentation), pp. 157–163.
+- **Local–Global Feature Fusion for Subject-Independent Electroencephalography (EEG) Emotion Recognition**  
+  IEEE Xplore: https://ieeexplore.ieee.org/document/11837769/ · DOI: [10.1109/embc60369.2026.11837769](https://doi.org/10.1109/embc60369.2026.11837769)  
   Preprint: https://arxiv.org/abs/2601.08094
 
 <p align="center">
@@ -165,8 +166,18 @@ To ensure fair and reproducible results:
 
 ## Citation
 
-If you find this repository useful in your research, please consider citing it.
-A BibTeX entry will be provided upon paper publication.
+If you find this repository useful in your research, please consider citing the paper:
+
+```bibtex
+@inproceedings{zhou2026localglobal,
+  title     = {Local-Global Feature Fusion for Subject-Independent Electroencephalography (EEG) Emotion Recognition},
+  author    = {Zhou, Zheng and McEvoy, Isabella and Valderrama, Camilo E.},
+  booktitle = {2026 48th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)},
+  pages     = {157--163},
+  year      = {2026},
+  doi       = {10.1109/embc60369.2026.11837769}
+}
+```
 
 ---
 
